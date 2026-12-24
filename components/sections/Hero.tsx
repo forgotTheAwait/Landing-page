@@ -39,7 +39,7 @@ export default function Hero() {
           COMPUTER SCIENCE STUDENT
         </p>
 
-        <h1 className="hero-title max-w-5xl text-7xl font-black leading-[1.2] tracking-[-0.03em] md:text-8xl xl:text-[9rem]">
+        <h1 className="hero-title max-w-5xl text-5xl sm:text-7xl font-black leading-[1.2] tracking-[-0.03em] md:text-8xl xl:text-[9rem]">
           <span className="hero-line block pb-3">
             Building things
           </span>

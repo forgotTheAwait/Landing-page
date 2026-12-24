@@ -20,7 +20,7 @@ export default function About() {
           polished digital experiences.
         </p>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
 
           <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur-xl">
             <h3 className="text-xl font-semibold">
