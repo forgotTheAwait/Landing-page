@@ -64,9 +64,12 @@ export default function Hero() {
             View Projects
           </a>
 
-          <button className="rounded-full border border-zinc-700 px-7 py-3 font-semibold transition-all duration-300 hover:border-white hover:bg-white/5">
+          <a
+            href="https://github.com/forgotTheAwait"
+            className="rounded-full border border-zinc-700 px-7 py-3 font-semibold transition-all duration-300 hover:border-white hover:bg-white/5"
+          >
             GitHub
-          </button>
+          </a>
 
         </div>
 

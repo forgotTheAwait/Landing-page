@@ -21,14 +21,14 @@ export default function Contact() {
         <div className="mt-10 flex flex-wrap gap-4">
 
           <a
-            href="mailto:your@email.com"
+            href="mailto:alireza@akbaridev.ir"
             className="rounded-full bg-white px-7 py-3 font-semibold !text-black transition hover:scale-105"
           >
             Email Me
           </a>
 
           <a
-            href="https://github.com"
+            href="https://github.com/forgotTheAwait"
             className="rounded-full border border-zinc-700 px-7 py-3 font-semibold transition hover:border-white"
           >
             <span className="inline-flex items-center gap-1">

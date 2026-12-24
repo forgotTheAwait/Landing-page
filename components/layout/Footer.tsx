@@ -9,21 +9,21 @@ export default function Footer() {
 
         <div className="flex gap-6">
           <a
-            href="#"
+            href="https://github.com/forgotTheAwait"
             className="transition hover:text-white"
           >
             GitHub
           </a>
 
           <a
-            href="#"
+            href="https://instagram.com/alireza.codes"
             className="transition hover:text-white"
           >
             Instagram
           </a>
 
           <a
-            href="#"
+            href="https://x.com/AkbariCodes"
             className="transition hover:text-white"
           >
             X
