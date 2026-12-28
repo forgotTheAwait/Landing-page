@@ -8,8 +8,8 @@ const projects = [
   {
     title: "Terminal Game",
     description:
-      "A Python terminal game focused on logic, OOP concepts, and clean code structure.",
-    tech: "Python, OOP",
+      "A Python game focused on teaching you clean and productive programming.",
+    tech: "Python",
   },
 ];
 
