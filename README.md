@@ -36,7 +36,6 @@ Designed with performance, clean aesthetics, and smooth interactions in mind.
 - ⚡ Built with Next.js 15
 - 🎭 Smooth page animations
 - 📱 Fully responsive
-- 🌙 Dark theme
 - 🚀 Optimized for performance
 - 🧩 Reusable components
 - 💼 Project showcase
