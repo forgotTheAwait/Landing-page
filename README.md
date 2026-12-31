@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # ✨ Alireza's Portfolio
 
@@ -8,13 +8,15 @@ Designed with performance, clean aesthetics, and smooth interactions in mind.
 
 <p>
   <a href="https://akbaridev.ir">
-    <img src="https://img.shields.io/badge/View_Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="View Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_Live_Website-akbaridev.ir-8B5CF6?style=for-the-badge" />
   </a>
+
   <a href="https://github.com/forgotTheAwait/Landing-page">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" />
   </a>
+
   <a href="https://github.com/forgotTheAwait/Landing-page/stargazers">
-    <img src="https://img.shields.io/github/stars/forgotTheAwait/Landing-page?style=for-the-badge" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/forgotTheAwait/Landing-page?style=for-the-badge" />
   </a>
 </p>
 
@@ -30,17 +32,60 @@ Designed with performance, clean aesthetics, and smooth interactions in mind.
 
 ---
 
+# 📸 Preview
+
+<p align="center">
+<img src="./assets/readme/home.png" alt="Portfolio Homepage" width="100%">
+</p>
+
+---
+
 # ✨ Features
 
 - 🎨 Modern & minimal UI
 - ⚡ Built with Next.js 15
 - 🎭 Smooth page animations
 - 📱 Fully responsive
+- 🌙 Dark theme
 - 🚀 Optimized for performance
 - 🧩 Reusable components
 - 💼 Project showcase
 - 📬 Contact section
 - 🎯 Clean typography
+
+---
+
+# 🖼 Gallery
+
+<table>
+<tr>
+<td width="50%">
+
+### 💼 Projects
+
+<img src="./assets/readme/Projects.png">
+
+</td>
+
+<td width="50%">
+
+### 👨‍💻 About
+
+<img src="./assets/readme/About.png">
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+### 📬 Contact
+
+<img src="./assets/readme/Contact.png">
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -58,31 +103,35 @@ Designed with performance, clean aesthetics, and smooth interactions in mind.
 
 # 🚀 Getting Started
 
-Clone the repository:
+Clone the repository
 
 ```bash
 git clone https://github.com/forgotTheAwait/Landing-page.git
 ```
 
-Move into the project:
+Move into the project
 
 ```bash
 cd Landing-page
 ```
 
-Install dependencies:
+Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
+Open
+
+```
+http://localhost:3000
+```
 
 ---
 
@@ -126,6 +175,10 @@ It helps others discover the project and motivates me to keep building.
 ---
 
 <div align="center">
+
+### 🌐 Live Website
+
+https://akbaridev.ir
 
 Made with ❤️ by **Alireza**
 

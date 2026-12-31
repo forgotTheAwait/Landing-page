@@ -1,5 +1,7 @@
+import { iconData } from "./iconData";
+
 /* Icons drifting behind the page.
-   Each row: file in /public/icons, color, left %, top %, size px, seconds per float */
+   Each row: name in iconData.ts, color, left %, top %, size px, seconds per float */
 const icons = [
   ["claude", "#d97757", 5, 14, 52, 9],
   ["python", "#3776ab", 89, 10, 56, 11],
@@ -23,7 +25,7 @@ export default function FloatingIcons() {
             width: size,
             height: size,
             backgroundColor: color,
-            maskImage: `url(/icons/${name}.svg)`,
+            maskImage: `url("${iconData[name]}")`,
             animationDuration: `${time}s`,
             animationDelay: `-${i * 1.7}s`,
           }}
