@@ -1,3 +1,4 @@
+import Sheet from "@/components/ui/Sheet";
 const links = [
   { name: "Email", note: "alireza@akbaridev.ir", href: "mailto:alireza@akbaridev.ir", tilt: "-1.5deg" },
   { name: "GitHub", note: "forgotTheAwait", href: "https://github.com/forgotTheAwait", tilt: "1deg" },
@@ -8,7 +9,8 @@ const links = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto w-[90%] max-w-5xl py-20">
+    <section id="contact" className="mx-auto w-[90%] max-w-5xl py-12">
+      <Sheet>
       <div className="rule-thin" />
       <h2 className="font-headline py-5 text-4xl font-black md:text-5xl">
         Get in touch
@@ -33,6 +35,7 @@ export default function Contact() {
           </li>
         ))}
       </ul>
+      </Sheet>
     </section>
   );
 }

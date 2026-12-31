@@ -22,6 +22,14 @@ export default function Hero() {
       </div>
       <div className="rule-thin" />
 
+      <nav className="flex justify-center gap-8 pt-4 font-headline text-lg font-bold">
+        {["About", "Projects", "Contact"].map((name) => (
+          <a key={name} href={`#${name.toLowerCase()}`} className="underline-offset-4 hover:underline">
+            {name}
+          </a>
+        ))}
+      </nav>
+
       <p className="font-headline mx-auto mt-14 max-w-3xl text-center text-3xl font-bold leading-snug md:text-5xl">
         Modern, fast, and thoughtfully designed web experiences.
       </p>

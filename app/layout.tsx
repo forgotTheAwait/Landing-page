@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
+import PageTear from "@/components/ui/PageTear";
+import FloatingIcons from "@/components/ui/FloatingIcons";
 import { Analytics } from "@vercel/analytics/next";
 
 const serif = Playfair_Display({
@@ -44,7 +46,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${serif.variable} ${sans.variable}`}>
       <body>
+        <FloatingIcons />
         {children}
+        <PageTear />
         <Analytics />
       </body>
     </html>

@@ -101,3 +101,170 @@ a {
     scroll-behavior: auto;
   }
 }
+
+/* ---------- paper sheet + paperclip ---------- */
+.sheet {
+  position: relative;
+  padding: 2.5rem 1.5rem;
+  /* the shadow follows the torn outline */
+  filter: drop-shadow(0 2px 2px rgba(60, 40, 10, 0.25))
+    drop-shadow(0 12px 14px rgba(60, 40, 10, 0.18));
+}
+
+/* the torn page itself, kept behind the content */
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #faf5e8;
+  clip-path: polygon(0.0% 5px, 2.08% 2px, 4.17% 6px, 6.25% 0px, 8.33% 1px, 10.42% 8px, 12.5% 1px, 14.58% 5px, 16.67% 9px, 18.75% 0px, 20.83% 8px, 22.92% 3px, 25.0% 0px, 27.08% 1px, 29.17% 6px, 31.25% 6px, 33.33% 1px, 35.42% 3px, 37.5% 1px, 39.58% 8px, 41.67% 6px, 43.75% 0px, 45.83% 9px, 47.92% 1px, 50.0% 3px, 52.08% 9px, 54.17% 0px, 56.25% 9px, 58.33% 9px, 60.42% 6px, 62.5% 0px, 64.58% 3px, 66.67% 0px, 68.75% 8px, 70.83% 2px, 72.92% 4px, 75.0% 6px, 77.08% 2px, 79.17% 8px, 81.25% 1px, 83.33% 9px, 85.42% 4px, 87.5% 8px, 89.58% 2px, 91.67% 1px, 93.75% 9px, 95.83% 9px, 97.92% 3px, 100.0% 5px, calc(100% - 0px) 8.33%, calc(100% - 4px) 16.67%, calc(100% - 0px) 25.0%, calc(100% - 4px) 33.33%, calc(100% - 0px) 41.67%, calc(100% - 4px) 50.0%, calc(100% - 1px) 58.33%, calc(100% - 3px) 66.67%, calc(100% - 4px) 75.0%, calc(100% - 3px) 83.33%, calc(100% - 2px) 91.67%, 100.0% calc(100% - 7px), 97.92% calc(100% - 9px), 95.83% calc(100% - 7px), 93.75% calc(100% - 5px), 91.67% calc(100% - 4px), 89.58% calc(100% - 3px), 87.5% calc(100% - 2px), 85.42% calc(100% - 3px), 83.33% calc(100% - 1px), 81.25% calc(100% - 9px), 79.17% calc(100% - 4px), 77.08% calc(100% - 8px), 75.0% calc(100% - 7px), 72.92% calc(100% - 5px), 70.83% calc(100% - 7px), 68.75% calc(100% - 4px), 66.67% calc(100% - 9px), 64.58% calc(100% - 1px), 62.5% calc(100% - 1px), 60.42% calc(100% - 8px), 58.33% calc(100% - 6px), 56.25% calc(100% - 2px), 54.17% calc(100% - 5px), 52.08% calc(100% - 2px), 50.0% calc(100% - 7px), 47.92% calc(100% - 6px), 45.83% calc(100% - 0px), 43.75% calc(100% - 1px), 41.67% calc(100% - 8px), 39.58% calc(100% - 9px), 37.5% calc(100% - 5px), 35.42% calc(100% - 5px), 33.33% calc(100% - 5px), 31.25% calc(100% - 9px), 29.17% calc(100% - 7px), 27.08% calc(100% - 9px), 25.0% calc(100% - 7px), 22.92% calc(100% - 1px), 20.83% calc(100% - 1px), 18.75% calc(100% - 4px), 16.67% calc(100% - 7px), 14.58% calc(100% - 1px), 12.5% calc(100% - 0px), 10.42% calc(100% - 4px), 8.33% calc(100% - 9px), 6.25% calc(100% - 7px), 4.17% calc(100% - 4px), 2.08% calc(100% - 6px), 0.0% calc(100% - 5px), 0px 91.67%, 3px 83.33%, 2px 75.0%, 1px 66.67%, 4px 58.33%, 0px 50.0%, 3px 41.67%, 0px 33.33%, 1px 25.0%, 2px 16.67%, 1px 8.33%);
+}
+
+@media (min-width: 768px) {
+  .sheet {
+    padding: 3rem;
+  }
+}
+
+.paperclip {
+  position: absolute;
+  top: -26px;
+  right: 28px;
+  width: 30px;
+  height: 84px;
+  fill: none;
+  stroke: #7d8288;
+  stroke-width: 3;
+  stroke-linecap: round;
+  transform: rotate(7deg);
+  filter: drop-shadow(2px 3px 1px rgba(0, 0, 0, 0.3));
+  pointer-events: none;
+}
+
+/* ---------- torn paper animation ---------- */
+.page-tear,
+.dialog-tear {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.page-tear {
+  position: fixed;
+  z-index: 50;
+  animation: paper-in 250ms ease-out;
+}
+
+.dialog-tear {
+  position: absolute;
+  z-index: 3;
+}
+
+.tear-half {
+  position: absolute;
+  inset: 0;
+  background: var(--paper-dark);
+  animation-duration: 650ms;
+  animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  animation-fill-mode: forwards;
+}
+
+.page-tear .tear-half {
+  animation-delay: 320ms;
+}
+
+.tear-left {
+  animation-name: tear-left;
+  transform-origin: bottom left;
+}
+
+.tear-right {
+  animation-name: tear-right;
+  transform-origin: bottom right;
+}
+
+@keyframes paper-in {
+  from { opacity: 0; }
+}
+
+@keyframes tear-left {
+  to { transform: translateX(-70%) rotate(-12deg); }
+}
+
+@keyframes tear-right {
+  to { transform: translateX(70%) rotate(12deg); }
+}
+
+.paper-dialog {
+  margin: auto;
+  width: min(90vw, 32rem);
+  padding: 30px 8px 16px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.paper-dialog::backdrop {
+  background: rgba(29, 26, 22, 0.55);
+}
+
+.paper-dialog .dialog-tear {
+  top: 30px;
+  right: 8px;
+  bottom: 16px;
+  left: 8px;
+}
+
+/* keep the clip above the tearing paper */
+.paper-dialog .paperclip {
+  z-index: 4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog-tear {
+    display: none;
+  }
+}
+
+/* ---------- floating background icons ---------- */
+/* keeps the icons above the paper background but below the content */
+body {
+  isolation: isolate;
+}
+
+.floating-icons {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.floating-icons span {
+  position: absolute;
+  opacity: 0.35; /* raise for bolder icons */
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  animation: float 10s ease-in-out infinite alternate;
+}
+
+@keyframes float {
+  from { transform: translate(0, -14px) rotate(-8deg); }
+  to { transform: translate(10px, 18px) rotate(8deg); }
+}
+
+@media (max-width: 767px) {
+  .floating-icons span {
+    opacity: 0.15;
+    scale: 0.7;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-icons span {
+    animation: none;
+  }
+}

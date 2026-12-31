@@ -1,6 +1,9 @@
+import Sheet from "@/components/ui/Sheet";
+
 export default function About() {
   return (
-    <section id="about" className="mx-auto w-[90%] max-w-5xl py-20">
+    <section id="about" className="mx-auto w-[90%] max-w-5xl py-12">
+      <Sheet>
       <div className="rule-thin" />
       <h2 className="font-headline py-5 text-4xl font-black md:text-5xl">
         About
@@ -29,6 +32,7 @@ export default function About() {
           </div>
         </dl>
       </div>
+      </Sheet>
     </section>
   );
 }
